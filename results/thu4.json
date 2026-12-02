@@ -1,0 +1,83 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Dán thêm tối đa 3 người cắt từ simulator vào bản sao của ảnh train thật (dựa trên thu2) để xem AP50 person trên ảnh thật có tăng không.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {
+      "copies": 1,
+      "paste_person": 3,
+      "apply_to": "real"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 83,
+  "labels": "75fe2705e6c5",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 35,
+        "tp": 19,
+        "fp": 8,
+        "ap50": 58.4,
+        "recall": 54.3,
+        "precision": 70.4
+      },
+      "car": {
+        "support": 104,
+        "tp": 63,
+        "fp": 24,
+        "ap50": 64.4,
+        "recall": 60.6,
+        "precision": 72.4
+      },
+      "all": {
+        "support": 139,
+        "tp": 82,
+        "fp": 32,
+        "ap50": 61.4,
+        "recall": 59.0,
+        "precision": 71.9
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 2,
+        "ap50": 95.5,
+        "recall": 95.5,
+        "precision": 91.3
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 3,
+        "ap50": 97.6,
+        "recall": 97.9,
+        "precision": 94.0
+      }
+    }
+  }
+}

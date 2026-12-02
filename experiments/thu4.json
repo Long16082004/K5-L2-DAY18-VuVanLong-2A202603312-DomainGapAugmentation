@@ -1,0 +1,10 @@
+{
+  "note": "Dán thêm tối đa 3 người cắt từ simulator vào bản sao của ảnh train thật (dựa trên thu2) để xem AP50 person trên ảnh thật có tăng không.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {"copies": 1, "paste_person": 3, "apply_to": "real"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

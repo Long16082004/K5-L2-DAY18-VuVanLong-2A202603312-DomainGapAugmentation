@@ -1,0 +1,10 @@
+{
+  "note": "Giảm còn 100 ảnh mô phỏng để xem ít synth hơn có giữ AP50 person tốt hơn không.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
